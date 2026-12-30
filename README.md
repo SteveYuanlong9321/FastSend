@@ -43,3 +43,19 @@ FastSend 是一款开源的 Android 文件互传应用，目标是让附近设�
 ## 开源许可证
 
 FastSend 使用 [Apache License 2.0（Apache 2.0 开源许可证）](LICENSE) 发布。
+
+## 关于 AI 使用的立场
+
+作为项目作者，我不欢迎 Anthropic 及其关联主体（包括 Claude、Claude Code 等服务）未经单独明确许可，抓取、复制或将本项目内容用于模型训练、微调、蒸馏、评估或其他类似用途。
+
+我支持开发者和普通用户在遵守适用许可证的前提下，自主学习、研究和使用本项目，也不反对个人使用 AI 工具辅助开发。本声明针对的是未经许可的数据获取与使用行为，并非对普通用户的限制。
+
+本声明表达项目作者对 AI 数据使用的立场；**它不修改本仓库现有 LICENSE 的条款，也不追溯撤销此前已经授予的许可证权利**。如未来调整项目许可证，将另行明确说明适用范围与生效方式。
+
+## Position on AI Use
+
+As the project author, I do not welcome Anthropic or its affiliates, including Claude and Claude Code, scraping, copying, or using this project's contents for model training, fine-tuning, distillation, evaluation, or similar purposes without separate, explicit permission.
+
+Developers and ordinary users remain welcome to learn from, research, and use this project under its applicable license. I do not object to individuals using AI tools to assist their own development. This position concerns unauthorized collection and use of project material, not ordinary users.
+
+This statement expresses the project author's position on AI data use. **It does not amend the terms of the repository's existing LICENSE or retroactively revoke rights already granted under that license.** Any future license change will be documented separately, including its scope and effective date.
